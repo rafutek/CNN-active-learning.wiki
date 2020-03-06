@@ -1,5 +1,3 @@
-## Architecture
-***
 This page explains the architecture of the code.
 
 In this project, we have 2 main parts: the source code and the tests. Also, we test functions (unit tests) and main program (functional tests).
