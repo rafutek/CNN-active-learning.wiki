@@ -64,3 +64,9 @@ This page lists different examples of code usage.
    
    This will launch 8 active learnings, one per method and model and k.
 
+- **Experiment with a reduced dataset**
+
+  The image datasets are really big: 50000 images for CIFAR10 pool set (train + validation). So it is possible to truncate the pool set to 2000 images for example with:
+  ``` sh
+  python experiment.py --pool-length 2000
+  ```
