@@ -1,4 +1,4 @@
-This page lists all the sources that we used, from start to end:
+This page lists all the sources that we used:
 
 - [An active learning tutorial](https://towardsdatascience.com/active-learning-tutorial-57c3398e34d)
 
